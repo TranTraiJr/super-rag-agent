@@ -1,0 +1,16 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Environment variables (QUAN TRỌNG: Không bao giờ push key)
+.env
+
+# LangGraph local dev artifacts
+.langgraph/
+.langgraph_api/
+
+# Local database (nếu dùng SqliteSaver lưu local)
+*.sqlite
+*.db
